@@ -1,0 +1,1 @@
+Developed a modular JavaScript web application that performs arithmetic operations and dynamically displays user data fetched from a public API. Implemented ES6 modules, DOM manipulation, and Fetch API integration to create an interactive, responsive, and user-friendly interface for real-time data rendering.
