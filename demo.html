@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Modules Example</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>JavaScript Modules Demo</h1>
+  
+  <div class="container">
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <button id="btnAdd">Add</button>
+    <button id="btnMultiply">Multiply</button>
+  <button id="btnFetch">Fetch Users</button>    
+  </div>
+
+  <h2 id="result">Result will appear here</h2>
+
+<!-- Table for API data -->
+<table id="dataTable" border="1" class="api_table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Address</th>
+      <th>Website</th>
+      <th>Form</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Data will be injected here -->
+  </tbody>
+</table>
+
+<form id="adduserForm">
+  <label for="name">Name: </label>
+  <input type="text" id="name"><br>
+  <label for="email">E-mail</label>
+  <input type="text" id="email"><br>
+  <button id="btnUpload">Add new data</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+    </tr>
+  </thead>
+</table>
+
+  <!-- Load main script as module -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
